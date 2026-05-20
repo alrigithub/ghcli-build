@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "GhCLI.Plugin/1.0.0": {
+        "dependencies": {
+          "GhCLI.Core": "1.0.0",
+          "GhCLI.Protocol": "1.0.0"
+        },
+        "runtime": {
+          "GhCLI.Plugin.gha": {}
+        }
+      },
+      "GhCLI.Core/1.0.0": {
+        "dependencies": {
+          "GhCLI.Protocol": "1.0.0"
+        },
+        "runtime": {
+          "GhCLI.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "GhCLI.Protocol/1.0.0": {
+        "runtime": {
+          "GhCLI.Protocol.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GhCLI.Plugin/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GhCLI.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GhCLI.Protocol/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
