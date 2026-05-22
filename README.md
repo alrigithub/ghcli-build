@@ -40,6 +40,7 @@ git pull
 ## verify
 
 ```powershell
+.\GhCLI.exe health
 .\GhCLI.exe status
 ```
 
@@ -47,5 +48,6 @@ If multiple Rhino/Revit sessions are open:
 
 ```powershell
 .\GhCLI.exe sessions
+.\GhCLI.exe --session rhino-12345 health
 .\GhCLI.exe --session rhino-12345 status
 ```

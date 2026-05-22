@@ -27,7 +27,7 @@ $TargetFull = [System.IO.Path]::GetFullPath($TargetPath).TrimEnd("\")
 if ($SourceFull -ieq $TargetFull) {
   Write-Host "ghcli is already in the Grasshopper Libraries folder:"
   Write-Host $TargetFull
-  Write-Host "Restart Rhino, open Grasshopper, then run: .\GhCLI.exe status"
+  Write-Host "Restart Rhino, open Grasshopper, then run: .\GhCLI.exe health"
   return
 }
 
@@ -51,4 +51,5 @@ if (Test-Path -LiteralPath (Join-Path $SourceRoot "assets")) {
 
 Write-Host "Installed ghcli to $TargetFull"
 Write-Host "Restart Rhino, open Grasshopper, then verify with:"
+Write-Host "  $TargetFull\GhCLI.exe health"
 Write-Host "  $TargetFull\GhCLI.exe status"

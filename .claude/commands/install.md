@@ -16,5 +16,6 @@ If files are locked, tell the user to close Rhino completely and rerun `/install
 After install, tell the user to restart Rhino, open Grasshopper, and verify:
 
 ```powershell
+.\GhCLI.exe health
 .\GhCLI.exe status
 ```
